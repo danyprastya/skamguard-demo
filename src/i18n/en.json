@@ -1,0 +1,329 @@
+{
+  "common": {
+    "appName": "SkamGuard",
+    "tagline": "Your Scam Defense Companion",
+    "scan": "Scan",
+    "check": "Check",
+    "report": "Report",
+    "back": "Back",
+    "currentLanguage": "English",
+    "close": "Close",
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "retry": "Try again",
+    "share": "Share",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "learnMore": "Learn More",
+    "poweredBy": "Powered by Gemini AI & Vertex AI",
+    "number": "Number",
+    "type": "Type",
+    "link": "Link",
+    "unknown": "Unknown",
+    "thankYou": "Thank you!",
+    "desktopAlert": "For a better experience, please use a smartphone.",
+    "faq": "Help & FAQ"
+  },
+  "nav": {
+    "home": "Home",
+    "scan": "Check",
+    "history": "History",
+    "about": "About"
+  },
+  "home": {
+    "hero": "Not sure if it's a scam?",
+    "heroSub": "Upload a screenshot or paste a suspicious message. We'll check it for you in seconds.",
+    "ctaScan": "Scan Screenshot",
+    "ctaScanDesc": "Upload a suspicious WhatsApp, SMS, or email screenshot",
+    "ctaUrl": "Check a Link",
+    "ctaUrlDesc": "Paste a URL or link that you find suspicious",
+    "ctaPhone": "Check Phone Number",
+    "ctaPhoneDesc": "Enter a phone number to check against scam databases",
+    "ctaAnalyze": "Analyze",
+    "ctaCheckNow": "Check The\nMessage Now",
+    "statsTitle": "Scams in Malaysia",
+    "statsLoss": "Losses in 2025",
+    "statsCases": "Cases reported",
+    "statsDaily": "Cases per day",
+    "statsCasesTitle": "Online Scam Cases Reported",
+    "statsLossTitle": "Scam Losses Recorded",
+    "statsCasesSubtext": "cases in 2024",
+    "statsLossSubtext": "in 2024",
+    "heroSlides": {
+      "news": "News",
+      "slide1Title": "The Ultimate Guide to Spotting Scams in Malaysia",
+      "alert": "Alert",
+      "slide2Title": "The New Face of Scams in Malaysia: Faster, Smarter, and Harder to Detect",
+      "tip": "Tip",
+      "slide3Title": "Scam Losses in Malaysia Continue to Rise — Here’s What’s Changing in 2026"
+    }
+  },
+  "scan": {
+    "recommended": "Recommend",
+    "title": "Scan Suspicious Message",
+    "uploadTitle": "Upload Screenshot",
+    "uploadDesc": "Drag & drop image here, or tap to select",
+    "uploadButton": "Choose Image",
+    "cameraButton": "Take Photo",
+    "pasteTitle": "Message",
+    "pastePlaceholder": "Paste the WhatsApp, SMS, or email message here...",
+    "urlTitle": "Link",
+    "urlPlaceholder": "Paste URL here (e.g. https://...)",
+    "phoneTitle": "Phone Number",
+    "phonePlaceholder": "Enter number (e.g. 01X-XXXXXXX)",
+    "analyzeButton": "Analyze Now",
+    "analyzing": "Analyzing",
+    "loadingStep1": "Receiving screenshot...",
+    "loadingStep2": "Converting image to text...",
+    "loadingStep3": "Extracting message content...",
+    "loadingStep4": "Detecting URLs and links...",
+    "loadingStep5": "Analysing message with Gemini AI...",
+    "checkMessage": "Check Message",
+    "checkMessageDesc": "Enter a message to check against scam databases",
+    "thinking": {
+      "extracting": "Reading and extracting content...",
+      "checking": "Cross-referencing databases...",
+      "analyzing": "Deep analysis in progress...",
+      "scoring": "Calculating risk assessment...",
+      "extract1": "Scanning image for text and hidden content...",
+      "extract2": "Identifying sender details and message structure...",
+      "extract3": "Detecting embedded URLs and phone numbers...",
+      "check1": "Checking URLs against VirusTotal threat database...",
+      "check2": "Cross-referencing phone numbers with scam reports...",
+      "check3": "Searching Malaysian scam pattern knowledge base...",
+      "analyze1": "Evaluating language patterns for social engineering tactics...",
+      "analyze2": "Comparing against known Malaysian scam templates...",
+      "analyze3": "Assessing urgency cues and impersonation signals...",
+      "score1": "Aggregating evidence from all analysis tools...",
+      "score2": "Computing final risk score and generating action plan..."
+    }
+  },
+  "history": {
+    "title": "History",
+    "empty": "No scan history yet. Start by scanning a suspicious message.",
+    "clearAll": "Clear All",
+    "yesterday": "Yesterday",
+    "today": "Today",
+    "shareScore": "Share This Score",
+    "scanAgain": "Scan Again"
+  },
+  "report": {
+    "title": "Risk Report",
+    "scoreTitle": "Score",
+    "riskScore": "Risk Score",
+    "verdict": "Verdict",
+    "redFlags": "Red Flags Detected",
+    "actionPlan": "What You Should Do",
+    "scamType": "Scam Type Detected",
+    "shareReport": "Share This Report",
+    "shareWhatsApp": "Share via WhatsApp",
+    "newScan": "New Scan",
+    "aiExplanation": "AI Analysis",
+    "furtherVerification": "Further Verification",
+    "semakMuleTitle": "Check on Semak Mule (PDRM)",
+    "semakMuleDesc": "Number {{number}} will be auto-filled",
+    "reportNumberTitle": "Report This Number",
+    "reportNumberDesc": "Help protect the community from this scam number",
+    "reportUrlTitle": "Report This Link",
+    "reportUrlDesc": "Help protect the community from this scam link",
+    "reportModalTitle": "Report Scam",
+    "reportDescription": "Description (optional)",
+    "reportPlaceholder": "Describe how you were contacted...",
+    "reportSubmit": "Submit Report",
+    "reportAnonymous": "This information is stored anonymously to help other users.",
+    "reportSuccess": "Your report helps protect the community from scams.",
+    "phoneLabel": "Line",
+    "shareMessage": "⚠️ *SkamGuard Report*\n\nRisk Score: {{score}}/100\nVerdict: {{verdict}}\n{{scamLine}}\n{{explanation}}\n\nCheck your messages at SkamGuard 👉 {{url}}",
+    "verdicts": {
+      "safe": "Safe — No signs of fraud detected",
+      "low": "Low Risk — Be cautious, but likely safe",
+      "medium": "Medium Risk — Be alert, some suspicious signs found",
+      "high": "High Risk — This is most likely a scam",
+      "critical": "Critical Danger — This is almost certainly a scam!"
+    },
+    "verdictLabels": {
+      "safe": "Safe",
+      "suspicious": "Suspicious",
+      "dangerous": "Dangerous"
+    },
+    "verdictBadge": {
+      "safe": "This message appears to be safe.",
+      "medium": "This message has some suspicious signs.",
+      "high": "This message is likely a scam."
+    },
+    "actionItems": {
+      "dontTransfer": "DO NOT transfer money to any account",
+      "screenshot": "Take a screenshot of this conversation as evidence",
+      "callNSRC": "Call NSRC 997 immediately (8 AM - 8 PM)",
+      "blockSender": "Block the sender on the relevant platform",
+      "reportPlatform": "Report to the platform (WhatsApp/Telegram/etc)",
+      "reportPolice": "File a police report at the nearest station",
+      "checkSemakMule": "Check the number on PDRM's Semak Mule portal",
+      "dontClick": "DO NOT click any links in this message",
+      "dontShareOTP": "DO NOT share your OTP or passwords",
+      "verifyIdentity": "Verify the sender's identity through official channels"
+    }
+  },
+  "ai": {
+    "langInstruction": "Respond with red_flags, explanation, and all action_plan labels in English (clear, non-technical, empathetic language). ALL text in red_flags and action_plan labels MUST be in English.",
+    "fallbackExplanation": "Sorry, AI analysis could not be completed fully. Please try again.",
+    "fallbackAction": "Please try the analysis again",
+    "prompt": {
+      "languageName": "English",
+      "enforceLanguage": "CRITICAL: ALL user-facing text MUST be in English — this includes \"red_flags\", \"explanation\", and all \"label\" fields in action_plan. Do NOT mix languages.",
+      "exampleRedFlag": "Unsolicited job offer via messaging app, a common tactic for job scams",
+      "exampleExplanation": "Clear explanation in English",
+      "exampleDoNotRespond": "Do not reply to this message",
+      "exampleBlockNumber": "Block the sender's phone number",
+      "exampleCallNsrc": "Call NSRC at 997 to report the scam"
+    }
+  },
+  "scamTypes": {
+    "macauScam": {
+      "name": "Macau Scam",
+      "desc": "Scammers impersonate authorities (police, courts, LHDN) and demand money to 'settle a case'."
+    },
+    "loveScam": {
+      "name": "Love Scam",
+      "desc": "Scammers build fake romantic relationships to extract money from victims."
+    },
+    "jobScam": {
+      "name": "Job Scam",
+      "desc": "Fake job offers that require upfront payments or deposits."
+    },
+    "investmentScam": {
+      "name": "Investment Scam",
+      "desc": "Fake investment schemes promising unrealistically high returns."
+    },
+    "parcelScam": {
+      "name": "Parcel Scam",
+      "desc": "Scammers claim a package is held and require payment for release."
+    },
+    "phishing": {
+      "name": "Phishing",
+      "desc": "Fake links that mimic official websites to steal personal information."
+    },
+    "loanScam": {
+      "name": "Loan Scam",
+      "desc": "Fake loan offers that require 'processing fees' upfront."
+    },
+    "ecommerce": {
+      "name": "E-Commerce Scam",
+      "desc": "Sale of fake or non-existent goods through online platforms."
+    }
+  },
+  "toast": {
+    "reportSuccess": "Report submitted!",
+    "reportSuccessDesc": "Thank you. Your report helps protect the community.",
+    "reportFailed": "Report failed",
+    "reportFailedDesc": "Could not submit your report. Please try again.",
+    "networkError": "Network error",
+    "networkErrorDesc": "Check your internet connection and try again."
+  },
+  "errors": {
+  "fileTooBig": "File is too large. Maximum size is 10MB.",
+  "invalidFormat": "File format not supported. Please use PNG, JPG, or WEBP.",
+  "networkError": "Network issue. Please check your internet connection.",
+  "analysisError": "Error during analysis. Please try again.",
+  "invalidUrl": "Invalid URL. Please enter a valid URL.",
+  "invalidPhone": "Invalid phone number. Please use Malaysian format (01X-XXXXXXX).",
+  "globalTitle": "Unexpected Error",
+  "globalDesc": "Something unexpected happened. Please try again.",
+  "globalDigest": "digest",
+  "scanTitle": "Scan Failed",
+  "scanDesc": "An error occurred while loading the scan page. Please try again or go back to the home page.",
+  "reportTitle": "Report Unavailable",
+  "reportDesc": "The analysis report could not be loaded. This may happen if you opened this page directly. Please start a new scan.",
+  "tryAgain": "Try Again",
+  "goHome": "Home",
+  "startNewScan": "Start New Scan"
+  },
+  "footer": {
+    "disclaimer": "SkamGuard uses AI for analysis. Results are for reference only and do not constitute legal advice.",
+    "emergency": "If you have been a victim of fraud, call NSRC 997 immediately."
+  },
+  "auth": {
+    "signIn": "Sign In",
+    "register": "Create Account",
+    "continueGoogle": "Continue with Google",
+    "or": "or",
+    "email": "Email",
+    "password": "Password",
+    "noAccount": "Don't have an account?",
+    "hasAccount": "Already have an account?",
+    "signOut": "Sign Out",
+    "myAccount": "My Account"
+  },
+  "shareDrawer": {
+    "title": "Share this Scam Alert",
+    "subtext": "Warn your friends and family before they fall for it.",
+    "whatsapp": "Whatsapp",
+    "messages": "Messages",
+    "facebook": "Facebook",
+    "saveToPhotos": "Save to Photos",
+    "nativeShare": "Share via..."
+  },
+  "onboarding": {
+    "step1": {
+      "headline": "Something feels off about that message?",
+      "subtext1": "You're not alone.",
+      "millions": "Millions",
+      "of": "of",
+      "malaysians": "Malaysians",
+      "subtext2": "receive scam messages every single day. Let us check it for you.",
+      "showMeHow": "Show Me How",
+      "skip": "Skip"
+    },
+    "step2": {
+      "headline": "Suspicious message?",
+      "subtext": "Check it now."
+    },
+    "step3": {
+      "headline": "Scan the screenshot",
+      "subtext": "One upload checks everything — message, link, and number."
+    },
+    "step4": {
+      "headline": "Upload a screenshot",
+      "subtext": "Upload a screenshot of the suspicious message you received. Works with WhatsApp, SMS, Telegram & Email.",
+      "tip": "Tip: Make sure the message, phone number and link are visible in the screenshot."
+    },
+    "step5": {
+      "headline": "Ready to analyse",
+      "subtext": "Tap Analyse Now and SkamGuard will do the rest.",
+      "analyseNow": "Analyse Now"
+    },
+    "step6": {
+      "headline": "Let SkamGuard do the thing",
+      "subtext": "We check the message, links and phone number all at once."
+    },
+    "step7": {
+      "headline": "SkamGuard Report",
+      "subtext": "This is where you'll see the full scan result. Tap anywhere to finish the tour."
+    },
+    "step8": {
+      "headline": "Share the report",
+      "subtext": "You can share the reports to warn others who might receive the same scam message."
+    },
+    "step9": {
+      "headline": "Share the report",
+      "subtext": "Share to WhatsApp, Messages, Facebook, or save the image."
+    },
+    "step10": {
+      "headline": "Scan again",
+      "subtext": "Have another suspicious message? Start a new scan here."
+    },
+    "step11": {
+      "headline": "History",
+      "subtext": "All your past scan results are saved here."
+    },
+    "step12": {
+      "headline": "History",
+      "subtext": "Revisit any of your previous scan results here.",
+      "gotIt": "Got it! 🎉"
+    },
+    "fakeHistory": {
+      "dangerous": "Dangerous",
+      "date": "Yesterday · 11:11 PM"
+    }
+  }
+}

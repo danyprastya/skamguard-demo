@@ -1,0 +1,43 @@
+{
+  "name": "skamguard",
+  "version": "0.1.0",
+  "private": true,
+  "description": "SkamGuard — Malaysia's Real-Time AI Scam Defense Companion",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start -p ${PORT:-8080}",
+    "lint": "eslint ."
+  },
+  "dependencies": {
+    "@genkit-ai/firebase": "1.32.0",
+    "@genkit-ai/google-genai": "^1.32.0",
+    "@google/genai": "^1.50.1",
+    "@upstash/ratelimit": "2.0.8",
+    "@upstash/redis": "1.38.0",
+    "firebase": "^12.12.0",
+    "firebase-admin": "^12.0.0",
+    "framer-motion": "^12.38.0",
+    "genkit": "^1.32.0",
+    "html-to-image": "1.11.13",
+    "lucide-react": "^1.8.0",
+    "next": "16.2.4",
+    "react": "19.2.4",
+    "react-dom": "19.2.4",
+    "zod": "^4.3.6",
+    "zustand": "^5.0.12"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.2.4",
+    "tailwindcss": "^4",
+    "typescript": "^5"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

@@ -1,0 +1,329 @@
+{
+  "common": {
+    "appName": "SkamGuard",
+    "tagline": "Teman Pertahanan Scam Anda",
+    "scan": "Imbas",
+    "check": "Semak",
+    "report": "Laporan",
+    "back": "Kembali",
+    "currentLanguage": "Malay",
+    "close": "Tutup",
+    "loading": "Memuatkan...",
+    "error": "Ralat berlaku",
+    "retry": "Cuba semula",
+    "share": "Kongsi",
+    "cancel": "Batal",
+    "confirm": "Sahkan",
+    "learnMore": "Ketahui Lebih Lanjut",
+    "poweredBy": "Dikuasakan oleh Gemini AI",
+    "number": "Nombor",
+    "type": "Jenis",
+    "link": "Pautan",
+    "unknown": "Tidak Diketahui",
+    "thankYou": "Terima kasih!",
+    "desktopAlert": "Untuk pengalaman yang lebih baik, sila gunakan telefon pintar.",
+    "faq": "Bantuan & FAQ"
+  },
+  "nav": {
+    "home": "Utama",
+    "scan": "Imbas",
+    "history": "Sejarah",
+    "about": "Tentang"
+  },
+  "home": {
+    "hero": "Tak pasti sama ada ini scam?",
+    "heroSub": "Muat naik tangkapan skrin atau tampal mesej yang mencurigakan. Kami akan semak untuk anda dalam beberapa saat.",
+    "ctaScan": "Imbas Tangkapan Skrin",
+    "ctaScanDesc": "Muat naik screenshot WhatsApp, SMS, atau e-mel yang mencurigakan",
+    "ctaUrl": "Semak Pautan",
+    "ctaUrlDesc": "Tampal URL atau pautan yang anda rasa mencurigakan",
+    "ctaPhone": "Semak Nombor Telefon",
+    "ctaPhoneDesc": "Masukkan nombor telefon untuk disemak di pangkalan data scam",
+    "ctaAnalyze": "Analisis",
+    "ctaCheckNow": "Semak Mesej\nSekarang",
+    "statsTitle": "Scam di Malaysia",
+    "statsLoss": "Kerugian 2025",
+    "statsCases": "Kes dilaporkan",
+    "statsDaily": "Kes setiap hari",
+    "statsCasesTitle": "Kes Scam Dalam Talian Dilaporkan",
+    "statsLossTitle": "Kerugian Scam Direkodkan",
+    "statsCasesSubtext": "kes pada 2024",
+    "statsLossSubtext": "pada 2024",
+    "heroSlides": {
+      "news": "Berita",
+      "slide1Title": "Panduan Lengkap Mengesan Scam di Malaysia",
+      "alert": "Amaran",
+      "slide2Title": "Wajah Baharu Scam di Malaysia: Lebih Pantas, Lebih Canggih dan Lebih Sukar Dikesan",
+      "tip": "Petua",
+      "slide3Title": "Kerugian Scam di Malaysia Terus Meningkat — Ini Perubahan pada 2026"
+    }
+  },
+  "scan": {
+    "recommended": "Disyorkan",
+    "title": "Imbas Mesej Mencurigakan",
+    "uploadTitle": "Muat Naik Tangkapan Skrin",
+    "uploadDesc": "Seret & lepas gambar di sini, atau tekan untuk memilih",
+    "uploadButton": "Pilih Gambar",
+    "cameraButton": "Ambil Gambar",
+    "pasteTitle": "Mesej",
+    "pastePlaceholder": "Tampal mesej WhatsApp, SMS, atau e-mel di sini...",
+    "urlTitle": "Pautan",
+    "urlPlaceholder": "Tampal URL di sini (contoh: https://...)",
+    "phoneTitle": "nombor telefon",
+    "phonePlaceholder": "Masukkan nombor (contoh: 01X-XXXXXXX)",
+    "analyzeButton": "Analisis Sekarang",
+    "analyzing": "Menganalisis",
+    "loadingStep1": "Menerima tangkapan skrin...",
+    "loadingStep2": "Menukar imej kepada teks...",
+    "loadingStep3": "Mengekstrak kandungan mesej...",
+    "loadingStep4": "Mengesan URL dan pautan...",
+    "loadingStep5": "Menganalisis mesej dengan Gemini AI...",
+    "checkMessage": "Semak Mesej",
+    "checkMessageDesc": "Masukkan mesej untuk disemak di pangkalan data scam",
+    "thinking": {
+      "extracting": "Membaca dan mengekstrak kandungan...",
+      "checking": "Menyemak pangkalan data...",
+      "analyzing": "Analisis mendalam sedang berjalan...",
+      "scoring": "Mengira penilaian risiko...",
+      "extract1": "Mengimbas imej untuk teks dan kandungan tersembunyi...",
+      "extract2": "Mengenal pasti butiran pengirim dan struktur mesej...",
+      "extract3": "Mengesan URL dan nombor telefon terbenam...",
+      "check1": "Menyemak URL di pangkalan data ancaman VirusTotal...",
+      "check2": "Merujuk silang nombor telefon dengan laporan scam...",
+      "check3": "Mencari pangkalan data corak scam Malaysia...",
+      "analyze1": "Menilai corak bahasa untuk taktik kejuruteraan sosial...",
+      "analyze2": "Membandingkan dengan template scam Malaysia yang dikenali...",
+      "analyze3": "Menilai isyarat kedesakan dan peniruan identiti...",
+      "score1": "Mengumpul bukti daripada semua alat analisis...",
+      "score2": "Mengira skor risiko akhir dan menjana pelan tindakan..."
+    }
+  },
+  "history": {
+    "title": "Sejarah",
+    "empty": "Belum ada sejarah imbasan. Mulakan dengan mengimbas mesej yang mencurigakan.",
+    "clearAll": "Padam Semua",
+    "yesterday": "Semalam",
+    "today": "Hari Ini",
+    "shareScore": "Kongsi Skor Ini",
+    "scanAgain": "Imbas Semula"
+  },
+  "report": {
+    "title": "Laporan Risiko",
+    "scoreTitle": "Skor",
+    "riskScore": "Skor Risiko",
+    "verdict": "Keputusan",
+    "redFlags": "Tanda Bahaya Dikesan",
+    "actionPlan": "Apa yang Anda Perlu Lakukan",
+    "scamType": "Jenis Scam Dikesan",
+    "shareReport": "Kongsi Laporan Ini",
+    "shareWhatsApp": "Kongsi via WhatsApp",
+    "newScan": "Imbasan Baru",
+    "aiExplanation": "Penjelasan AI",
+    "furtherVerification": "Semakan Lanjut",
+    "semakMuleTitle": "Semak di Semak Mule (PDRM)",
+    "semakMuleDesc": "Nombor {{number}} akan diisi automatik",
+    "reportNumberTitle": "Laporkan Nombor Ini",
+    "reportNumberDesc": "Bantu lindungi komuniti daripada nombor scam ini",
+    "reportUrlTitle": "Laporkan Pautan Ini",
+    "reportUrlDesc": "Bantu lindungi komuniti daripada pautan penipuan ini",
+    "reportModalTitle": "Laporkan Scam",
+    "reportDescription": "Keterangan (pilihan)",
+    "reportPlaceholder": "Terangkan bagaimana anda dihubungi...",
+    "reportSubmit": "Hantar Laporan",
+    "reportAnonymous": "Maklumat ini akan disimpan secara anonim untuk membantu pengguna lain.",
+    "reportSuccess": "Laporan anda membantu melindungi komuniti daripada scam.",
+    "phoneLabel": "Talian",
+    "shareMessage": "⚠️ *Laporan SkamGuard*\n\nSkor Risiko: {{score}}/100\nKeputusan: {{verdict}}\n{{scamLine}}\n{{explanation}}\n\nSemak mesej anda di SkamGuard 👉 {{url}}",
+    "verdicts": {
+      "safe": "Selamat — Tiada tanda penipuan dikesan",
+      "low": "Risiko Rendah — Berhati-hati, tetapi kemungkinan selamat",
+      "medium": "Risiko Sederhana — Berwaspada, ada beberapa tanda mencurigakan",
+      "high": "Risiko Tinggi — Kemungkinan besar ini adalah penipuan",
+      "critical": "Bahaya Kritikal — Ini hampir pasti penipuan!"
+    },
+    "verdictLabels": {
+      "safe": "Selamat",
+      "suspicious": "Mencurigakan",
+      "dangerous": "Berbahaya"
+    },
+    "verdictBadge": {
+      "safe": "Mesej ini kelihatan selamat.",
+      "medium": "Mesej ini mempunyai beberapa tanda mencurigakan.",
+      "high": "Mesej ini berkemungkinan besar adalah penipuan."
+    },
+    "actionItems": {
+      "dontTransfer": "JANGAN pindahkan wang ke mana-mana akaun",
+      "screenshot": "Ambil tangkapan skrin perbualan ini sebagai bukti",
+      "callNSRC": "Hubungi NSRC 997 segera (8 pagi - 8 malam)",
+      "blockSender": "Blokir pengirim di platform berkenaan",
+      "reportPlatform": "Laporkan ke platform (WhatsApp/Telegram/dll)",
+      "reportPolice": "Buat laporan polis di balai terdekat",
+      "checkSemakMule": "Semak nombor di portal Semak Mule PDRM",
+      "dontClick": "JANGAN klik sebarang pautan dalam mesej ini",
+      "dontShareOTP": "JANGAN kongsi OTP atau kata laluan anda",
+      "verifyIdentity": "Sahkan identiti pengirim melalui saluran rasmi"
+    }
+  },
+  "ai": {
+    "langInstruction": "Respond with red_flags, explanation, and all action_plan labels in Bahasa Malaysia (clear, non-technical, empathetic language that a 40-60 year old Malaysian would understand). SEMUA teks red_flags dan action_plan label WAJIB dalam Bahasa Malaysia.",
+    "fallbackExplanation": "Maaf, analisis AI tidak dapat diselesaikan sepenuhnya. Sila cuba semula.",
+    "fallbackAction": "Sila cuba analisis semula",
+    "prompt": {
+      "languageName": "Bahasa Malaysia",
+      "enforceLanguage": "KRITIKAL: SEMUA teks yang ditampilkan kepada pengguna WAJIB dalam Bahasa Malaysia — termasuk \"red_flags\", \"explanation\", dan semua \"label\" dalam action_plan. JANGAN campur bahasa.",
+      "exampleRedFlag": "Tawaran kerja yang tidak diminta melalui aplikasi pesanan, taktik biasa penipuan pekerjaan",
+      "exampleExplanation": "Penjelasan yang jelas dalam Bahasa Malaysia",
+      "exampleDoNotRespond": "Jangan balas mesej ini",
+      "exampleBlockNumber": "Block nombor pengirim",
+      "exampleCallNsrc": "Hubungi NSRC di talian 997 untuk lapor penipuan"
+    }
+  },
+  "scamTypes": {
+    "macauScam": {
+      "name": "Macau Scam",
+      "desc": "Penipu menyamar sebagai pihak berkuasa (polis, mahkamah, LHDN) dan menuntut wang untuk 'menyelesaikan kes'."
+    },
+    "loveScam": {
+      "name": "Love Scam",
+      "desc": "Penipu membina hubungan romantik palsu untuk mendapatkan wang daripada mangsa."
+    },
+    "jobScam": {
+      "name": "Job Scam",
+      "desc": "Tawaran kerja palsu yang memerlukan bayaran pendahuluan atau deposit."
+    },
+    "investmentScam": {
+      "name": "Penipuan Pelaburan",
+      "desc": "Skim pelaburan palsu yang menjanjikan pulangan luar biasa tinggi."
+    },
+    "parcelScam": {
+      "name": "Parcel Scam",
+      "desc": "Penipu mendakwa ada bungkusan yang ditahan dan memerlukan bayaran untuk pengeluaran."
+    },
+    "phishing": {
+      "name": "Phishing",
+      "desc": "Pautan palsu yang menyerupai laman web rasmi untuk mencuri maklumat peribadi."
+    },
+    "loanScam": {
+      "name": "Penipuan Pinjaman",
+      "desc": "Tawaran pinjaman palsu yang memerlukan 'yuran pemprosesan' terlebih dahulu."
+    },
+    "ecommerce": {
+      "name": "Penipuan E-Dagang",
+      "desc": "Penjualan barangan palsu atau tidak wujud melalui platform dalam talian."
+    }
+  },
+  "toast": {
+    "reportSuccess": "Laporan berjaya dihantar!",
+    "reportSuccessDesc": "Terima kasih. Laporan anda membantu melindungi komuniti.",
+    "reportFailed": "Laporan gagal",
+    "reportFailedDesc": "Laporan tidak dapat dihantar. Sila cuba semula.",
+    "networkError": "Ralat rangkaian",
+    "networkErrorDesc": "Semak sambungan internet anda dan cuba semula."
+  },
+  "errors": {
+  "fileTooBig": "Saiz fail terlalu besar. Maksimum 10MB.",
+  "invalidFormat": "Format fail tidak disokong. Sila gunakan PNG, JPG, atau WEBP.",
+  "networkError": "Masalah rangkaian. Sila pastikan anda ada sambungan internet.",
+  "analysisError": "Ralat semasa analisis. Sila cuba semula.",
+  "invalidUrl": "URL tidak sah. Sila masukkan URL yang betul.",
+  "invalidPhone": "Nombor telefon tidak sah. Sila gunakan format Malaysia (01X-XXXXXXX).",
+  "globalTitle": "Ralat Tidak Dijangka",
+  "globalDesc": "Sesuatu yang tidak dijangka berlaku. Sila cuba semula.",
+  "globalDigest": "digest",
+  "scanTitle": "Imbasan Gagal",
+  "scanDesc": "Ralat berlaku semasa memuat halaman imbasan. Sila cuba semula atau kembali ke laman utama.",
+  "reportTitle": "Laporan Tidak Tersedia",
+  "reportDesc": "Laporan analisis tidak dapat dimuatkan. Ini mungkin berlaku jika anda membuka halaman ini secara terus. Sila mulakan imbasan baharu.",
+  "tryAgain": "Cuba Semula",
+  "goHome": "Laman Utama",
+  "startNewScan": "Mula Imbasan Baharu"
+  },
+  "footer": {
+    "disclaimer": "SkamGuard menggunakan AI untuk analisis. Keputusan adalah untuk rujukan sahaja dan bukan nasihat undang-undang.",
+    "emergency": "Jika anda telah menjadi mangsa penipuan, hubungi NSRC 997 segera."
+  },
+  "auth": {
+    "signIn": "Log Masuk",
+    "register": "Daftar Akaun",
+    "continueGoogle": "Teruskan dengan Google",
+    "or": "atau",
+    "email": "E-mel",
+    "password": "Kata Laluan",
+    "noAccount": "Belum ada akaun?",
+    "hasAccount": "Sudah ada akaun?",
+    "signOut": "Log Keluar",
+    "myAccount": "Akaun Saya"
+  },
+  "shareDrawer": {
+    "title": "Kongsi Amaran Scam Ini",
+    "subtext": "Beri amaran kepada keluarga dan rakan sebelum mereka menjadi mangsa.",
+    "whatsapp": "Whatsapp",
+    "messages": "Mesej",
+    "facebook": "Facebook",
+    "saveToPhotos": "Simpan Gambar",
+    "nativeShare": "Kongsi melalui..."
+  },
+  "onboarding": {
+    "step1": {
+      "headline": "Rasa pelik dengan mesej tu?",
+      "subtext1": "Anda tidak keseorangan.",
+      "millions": "Berjuta-juta",
+      "of": "rakyat",
+      "malaysians": "Malaysia",
+      "subtext2": "menerima mesej scam setiap hari. Biar kami semak untuk anda.",
+      "showMeHow": "Tunjukkan Caranya",
+      "skip": "Langkau"
+    },
+    "step2": {
+      "headline": "Mesej mencurigakan?",
+      "subtext": "Semak sekarang."
+    },
+    "step3": {
+      "headline": "Imbas tangkapan skrin",
+      "subtext": "Satu muat naik semak semuanya — mesej, pautan, dan nombor."
+    },
+    "step4": {
+      "headline": "Muat naik tangkapan skrin",
+      "subtext": "Muat naik tangkapan skrin mesej mencurigakan yang anda terima. Berfungsi dengan WhatsApp, SMS, Telegram & E-mel.",
+      "tip": "Tip: Pastikan mesej, nombor telefon dan pautan kelihatan dalam tangkapan skrin."
+    },
+    "step5": {
+      "headline": "Sedia untuk dianalisis",
+      "subtext": "Tekan Analisis Sekarang dan SkamGuard akan uruskan selebihnya.",
+      "analyseNow": "Analisis Sekarang"
+    },
+    "step6": {
+      "headline": "Biar SkamGuard semak",
+      "subtext": "Kami semak mesej, pautan dan nombor telefon sekaligus."
+    },
+    "step7": {
+      "headline": "Laporan SkamGuard",
+      "subtext": "Di sini anda akan melihat keputusan imbasan penuh. Tekan mana-mana untuk teruskan."
+    },
+    "step8": {
+      "headline": "Kongsi laporan",
+      "subtext": "Anda boleh kongsi laporan untuk memberi amaran kepada orang lain yang mungkin menerima mesej scam yang sama."
+    },
+    "step9": {
+      "headline": "Kongsi laporan",
+      "subtext": "Kongsi ke WhatsApp, Mesej, Facebook, atau simpan gambar."
+    },
+    "step10": {
+      "headline": "Imbas semula",
+      "subtext": "Ada mesej mencurigakan lain? Mulakan imbasan baru di sini."
+    },
+    "step11": {
+      "headline": "Sejarah",
+      "subtext": "Semua keputusan imbasan lepas anda disimpan di sini."
+    },
+    "step12": {
+      "headline": "Sejarah",
+      "subtext": "Lihat semula mana-mana keputusan imbasan lepas anda di sini.",
+      "gotIt": "Faham! 🎉"
+    },
+    "fakeHistory": {
+      "dangerous": "Berbahaya",
+      "date": "Semalam · 11:11 PM"
+    }
+  }
+}
