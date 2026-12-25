@@ -43,7 +43,7 @@ export default function BottomNav() {
                 data-tour={item.href === '/history' ? 'history-nav-btn' : undefined}
                 initial={false}
                 animate={{
-                  backgroundColor: isActive ? "#E0F2FE" : "transparent",
+                  backgroundColor: isActive ? "#E0F2FE" : "rgba(224, 242, 254, 0)",
                 }}
                 transition={{ type: "spring", stiffness: 400, damping: 30 }}
                 className="flex items-center justify-center gap-2 rounded-full px-3 py-2.5 cursor-pointer"

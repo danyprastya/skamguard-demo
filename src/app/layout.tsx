@@ -117,7 +117,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="ms" suppressHydrationWarning className={`${plusJakartaSans.variable}`}>
+    <html lang="ms" data-scroll-behavior="smooth" suppressHydrationWarning className={`${plusJakartaSans.variable}`}>
       <head>
         <JsonLd />
       </head>

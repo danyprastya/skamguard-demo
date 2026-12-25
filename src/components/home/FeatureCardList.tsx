@@ -43,6 +43,7 @@ export default function FeatureCardList() {
               src="/icons/IconSearchWhite.png"
               alt=""
               fill
+              sizes="140px"
               className="object-contain"
               aria-hidden="true"
             />
